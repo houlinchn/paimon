@@ -1,0 +1,20 @@
+paimon-core/src/test/java/org/apache/paimon/table/PartialUpdateFirstRetractTableTest.java
+  s_0f686a81b0205a::t_0b4723546e1ad3 138-175
+  s_0f686a81b0205a::t_9e8770a4bd35a1 194-196
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.52-trip",
+  "base_commit_sha": "5bc6fce36eb9bec5d6c1ebcd22c11d1d1713e7c6",
+  "prompts": {},
+  "sessions": {
+    "s_0f686a81b0205a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "73c174b5-b78a-43a3-b5d5-16c7583429c2",
+        "model": "claude-opus-5.5"
+      },
+      "human_author": "l_hou <l_hou@trip.com>"
+    }
+  }
+}
