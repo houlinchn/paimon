@@ -1,0 +1,45 @@
+paimon-core/src/main/java/org/apache/paimon/postpone/PostponeBucketWriter.java
+  s_0f686a81b0205a::t_d3c1cdf2a29c1a 133-135
+paimon-core/src/main/java/org/apache/paimon/mergetree/compact/PartialUpdateMergeFunction.java
+  s_0f686a81b0205a::t_c35397a2774093 559-560,564
+paimon-core/src/main/java/org/apache/paimon/mergetree/compact/aggregate/AggregateMergeFunction.java
+  s_0f686a81b0205a::t_02375f69bddb66 129-130
+paimon-core/src/test/java/org/apache/paimon/mergetree/compact/ValidateRetractTest.java
+  s_0f686a81b0205a::t_b023c49b8d2db3 24
+  s_0f686a81b0205a::t_350a52e5eae498 74-75
+paimon-core/src/main/java/org/apache/paimon/mergetree/compact/MergeFunction.java
+  s_0f686a81b0205a::t_e80955eebec9bb 54
+paimon-core/src/main/java/org/apache/paimon/mergetree/compact/aggregate/FieldAggregator.java
+  s_0f686a81b0205a::t_199b1b8bf15ad5 75-77
+paimon-core/src/main/java/org/apache/paimon/mergetree/compact/aggregate/FieldNestedUpdateAgg.java
+  s_0f686a81b0205a::t_32a013220552bc 149-165
+paimon-core/src/test/java/org/apache/paimon/mergetree/compact/aggregate/FieldAggregatorValidateRetractTest.java
+  s_0f686a81b0205a::t_ae6a7d2c909812 150
+  s_0f686a81b0205a::t_96bde7e2d95e8b 34,36
+  s_0f686a81b0205a::t_046421e25bc87b 89-90
+  s_0f686a81b0205a::t_58f5b8ee69745d 154-186
+  s_0f686a81b0205a::t_d5c3356ad56363 22-23
+paimon-core/src/test/java/org/apache/paimon/mergetree/compact/aggregate/TestLegacyRetractAggFactory.java
+  s_0f686a81b0205a::t_99dcf21c6ac850 25-26,28-30,42-48,56
+paimon-core/src/test/java/org/apache/paimon/table/PartialUpdateFirstRetractTableTest.java
+  s_0f686a81b0205a::t_fb7106a4c40c88 23
+  s_0f686a81b0205a::t_29e2f1811ef959 266-267
+  s_0f686a81b0205a::t_4155596b47e9a1 246-247
+  s_0f686a81b0205a::t_9bb020b4e5414d 238-245,248-265,268-286
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "58088984c84b6b982f8808b20b724577548c2da0",
+  "prompts": {},
+  "sessions": {
+    "s_0f686a81b0205a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "73c174b5-b78a-43a3-b5d5-16c7583429c2",
+        "model": "kiro/claude-opus-5.5"
+      },
+      "human_author": "l_hou <l_hou@trip.com>"
+    }
+  }
+}
