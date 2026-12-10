@@ -1,0 +1,34 @@
+paimon-core/src/main/java/org/apache/paimon/table/system/FilesTable.java
+  s_0f686a81b0205a::t_fffbbd6bd74bcc 35,57,200-206
+paimon-core/src/test/java/org/apache/paimon/table/system/FilesTableTest.java
+  s_0f686a81b0205a::t_1c5acfe3622c77 292-301,304-319,321-351,353-355,357-359
+  s_0f686a81b0205a::t_964a4ad267e1a4 302-303,320,356
+  s_0f686a81b0205a::t_2cf05bbb1fe522 361-376
+  s_11d3b2966c9a74::t_b01965bcfe2428 291
+  s_0f686a81b0205a::t_1d8defcb53df2c 352
+  s_0f686a81b0205a::t_142cea59f2d37a 62,66,68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "ba29c170b873e9171cb54c652f148f879d29e1a1",
+  "prompts": {},
+  "sessions": {
+    "s_0f686a81b0205a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "73c174b5-b78a-43a3-b5d5-16c7583429c2",
+        "model": "kiro/claude-opus-5.5"
+      },
+      "human_author": null
+    },
+    "s_11d3b2966c9a74": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c221b3c9-fb8c-4173-bc37-a532d94ec52a",
+        "model": "claude-opus-5.5"
+      },
+      "human_author": "l_hou <l_hou@trip.com>"
+    }
+  }
+}
